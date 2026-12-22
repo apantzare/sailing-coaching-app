@@ -23,7 +23,9 @@ drawing happens in a wind-aligned local frame).
 There is **no local gradle wrapper** and no system gradle. Builds happen via
 the GitHub Actions workflow that produces the APK. Don't claim "verified the
 build" locally — do a careful read-through, lean on the type system / IDE
-analysis if available, and let CI confirm.
+analysis if available, and let CI confirm. The workflow (`build.yml`) does not
+run on PRs: only on pushes to `main` and manual dispatch, and each run
+publishes a release marked latest.
 
 ## Git
 
